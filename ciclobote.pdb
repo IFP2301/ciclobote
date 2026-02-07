@@ -1,0 +1,22 @@
+HEADER    CYCLOHEXANE BOAT
+ATOM      1  C   MOL     1       1.500   0.000   0.800
+ATOM      2  C   MOL     1       0.750   1.300   0.000
+ATOM      3  C   MOL     1      -0.750   1.300   0.000
+ATOM      4  C   MOL     1      -1.500   0.000   0.800
+ATOM      5  C   MOL     1      -0.750  -1.300   0.000
+ATOM      6  C   MOL     1       0.750  -1.300   0.000
+
+ATOM      7  H   MOL     1       2.200   0.000   1.400
+ATOM      8  H   MOL     1       1.600   0.900   1.000
+ATOM      9  H   MOL     1       1.600  -0.900   1.000
+
+ATOM     10  H   MOL     1       1.100   2.100   0.000
+ATOM     11  H   MOL     1      -1.100   2.100   0.000
+
+ATOM     12  H   MOL     1      -2.200   0.000   1.400
+ATOM     13  H   MOL     1      -1.600   0.900   1.000
+ATOM     14  H   MOL     1      -1.600  -0.900   1.000
+
+ATOM     15  H   MOL     1      -1.100  -2.100   0.000
+ATOM     16  H   MOL     1       1.100  -2.100   0.000
+END
